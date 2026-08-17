@@ -1,0 +1,43 @@
+/* Common CSS start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul, ol, li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+body{
+    color: #FFFFFF;
+    background: #492D26;
+    font-family: "Pacifico", cursive;
+}
+/* Common CSS End */
+#Nav_bar{
+    max-height: 88px;
+}
+.nav_content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 597px;
+}
+.nav_content .image{
+    display: flex;
+    gap: 8px;
+    padding: 26px 0 27px 0;
+}
+.nav_content .image img{
+    background: transparent;
+}
+.nav_content .image span{
+    font-size: 20px;
+    line-height: auto;
+}
